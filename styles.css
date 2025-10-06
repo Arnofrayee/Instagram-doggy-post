@@ -22,7 +22,7 @@ main {
 	display: flex;
 	flex-direction: row;
 	background-color: white;
-	padding: 10px 15px;
+	padding: 18px 24px;
 }
 .items {
 	display: flex;
