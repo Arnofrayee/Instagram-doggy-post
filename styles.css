@@ -1,0 +1,112 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+body {
+	display: flex;
+	height: 100vh;
+	align-items: center;
+	justify-content: center;
+	background-color: #ffb763;
+	font-family: "Roboto";
+}
+main {
+	display: flex;
+	background-color: white;
+	flex-direction: column;
+	width: max-content;
+	border-radius: 12px;
+	overflow: hidden;
+}
+.top {
+	display: flex;
+	flex-direction: row;
+	background-color: white;
+	padding: 10px 15px;
+}
+.items {
+	display: flex;
+	gap: 12px;
+	width: 100%;
+	justify-content: space-between;
+	align-items: center;
+}
+.img1 {
+	width: 44px;
+	height: 44px;
+	border-radius: 999px;
+	display: flex;
+	justify-self: start;
+}
+.name {
+	display: flex;
+	align-self: center;
+	font-weight: 900;
+}
+.pfpname {
+	display: flex;
+	justify-self: start;
+	gap: 12px;
+}
+.dog {
+	width: 437px;
+	height: 415.75px;
+	object-fit: cover;
+}
+.ddots1 {
+	display: flex;
+	align-items: center;
+	width: 32px;
+	height: 8px;
+}
+.main {
+	display: flex;
+	flex-direction: column;
+}
+.bluebar {
+	display: flex;
+	padding: 14px 18px;
+	border: 0;
+	background-color: #1fa1ff;
+	font-weight: 900;
+	color: white;
+	justify-content: space-between;
+	text-decoration: none;
+}
+.bottom {
+	display: flex;
+	flex-direction: column;
+	padding: 24px 18px;
+	gap: 13px;
+}
+.interactions {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+}
+.start1 {
+	display: flex;
+	gap: 10px;
+}
+.i2 {
+	display: flex;
+	width: 22px;
+	height: 20px;
+}
+.fav {
+	display: flex;
+}
+.p1 {
+	font-weight: 400;
+	font-size: 16px;
+}
+.finaltext {
+	display: flex;
+	flex-direction: column;
+	gap: 0;
+}
+.p2 {
+	font-weight: 400;
+	font-size: 16px;
+}
